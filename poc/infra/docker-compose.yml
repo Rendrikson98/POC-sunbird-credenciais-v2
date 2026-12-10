@@ -1,0 +1,254 @@
+name: poc-sunbird
+
+services:
+  postgres-poc:
+    image: postgres:16-alpine
+    container_name: postgres-sunbird
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:5437:5432"
+    environment:
+      POSTGRES_DB: gestao_escolar
+      POSTGRES_USER: poc
+      POSTGRES_PASSWORD: poc
+    volumes:
+      - postgres-sunbird-dados:/var/lib/postgresql/data
+    networks:
+      - poc-sunbird
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U poc -d gestao_escolar"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  sunbird-db:
+    image: postgres:16-alpine
+    container_name: poc-sunbird-db
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:5438:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    volumes:
+      - poc-sunbird-db:/var/lib/postgresql/data
+      - ./sunbird-db/01-bancos.sql:/docker-entrypoint-initdb.d/01-bancos.sql:ro
+    networks:
+      - poc-sunbird
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  vault:
+    image: hashicorp/vault:1.13.3
+    container_name: poc-sunbird-vault
+    restart: unless-stopped
+    command: server  # o entrypoint da imagem ja acrescenta -config=/vault/config
+    cap_add:
+      - IPC_LOCK
+    ports:
+      - "127.0.0.1:8210:8200"
+    volumes:
+      - ./vault/vault.hcl:/vault/config/vault.hcl:ro
+      - poc-sunbird-vault-dados:/vault/file
+    networks:
+      - poc-sunbird
+
+  vault-init:
+    image: hashicorp/vault:1.13.3
+    container_name: poc-sunbird-vault-init
+    restart: "no"
+    entrypoint: ["sh", "/init.sh"]
+    depends_on:
+      - vault
+    volumes:
+      - ./vault/init.sh:/init.sh:ro
+      - poc-sunbird-vault-chaves:/vault-chaves
+    networks:
+      - poc-sunbird
+
+  identity:
+    build:
+      context: ../../../sunbird-rc-core/services/identity-service
+    image: poc-sunbird/identity:4639085f
+    container_name: poc-sunbird-identity
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3532:3332"
+    environment:
+      DATABASE_URL: postgres://postgres:postgres@sunbird-db:5432/identity
+      VAULT_ADDR: http://vault:8200
+      VAULT_TOKEN: poc-sunbird-identity
+      VAULT_BASE_URL: http://vault:8200/v1/
+      VAULT_ROOT_PATH: kv
+      VAULT_TIMEOUT: "5000"
+      VAULT_PROXY: "false"
+      SIGNING_ALGORITHM: Ed25519Signature2020
+      JWKS_URI: ""
+      ENABLE_AUTH: "false"
+      WEB_DID_BASE_URL: https://emissor.sunbird.test
+      NODE_EXTRA_CA_CERTS: /certs/cert.pem
+    volumes:
+      - ./certs:/certs:ro
+    depends_on:
+      vault-init:
+        condition: service_completed_successfully
+      sunbird-db:
+        condition: service_healthy
+    networks:
+      - poc-sunbird
+    healthcheck:
+      test: ["CMD-SHELL", "curl -f http://localhost:3332/health || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  credential-schema:
+    build:
+      context: ../../../sunbird-rc-core/services/credential-schema
+    image: poc-sunbird/credential-schema:4639085f
+    container_name: poc-sunbird-credential-schema
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3533:3333"
+    environment:
+      DATABASE_URL: postgres://postgres:postgres@sunbird-db:5432/credential_schema
+      IDENTITY_BASE_URL: http://identity:3332
+      JWKS_URI: ""
+      ENABLE_AUTH: "false"
+    depends_on:
+      sunbird-db:
+        condition: service_healthy
+      identity:
+        condition: service_healthy
+    networks:
+      - poc-sunbird
+    healthcheck:
+      test: ["CMD-SHELL", "curl -f http://localhost:3333/health || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  credential:
+    build:
+      context: ../../../sunbird-rc-core/services/credentials-service
+    image: poc-sunbird/credential:4639085f
+    container_name: poc-sunbird-credential
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3100:3000"
+    environment:
+      DATABASE_URL: postgres://postgres:postgres@sunbird-db:5432/credential
+      IDENTITY_BASE_URL: http://identity:3332
+      SCHEMA_BASE_URL: http://credential-schema:3333
+      CREDENTIAL_SERVICE_BASE_URL: http://credential:3000
+      JWKS_URI: ""
+      ENABLE_AUTH: "false"
+      QR_TYPE: W3C_VC
+      STATUS_LIST_ENABLED: "true"
+      NODE_EXTRA_CA_CERTS: /certs/cert.pem
+    volumes:
+      - ./certs:/certs:ro
+    depends_on:
+      sunbird-db:
+        condition: service_healthy
+      identity:
+        condition: service_healthy
+      credential-schema:
+        condition: service_healthy
+    networks:
+      - poc-sunbird
+    healthcheck:
+      test: ["CMD-SHELL", "curl -f http://localhost:3000/health || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  sunbird-init:
+    image: curlimages/curl:latest
+    container_name: poc-sunbird-init
+    restart: "no"
+    entrypoint: ["sh", "/init.sh"]
+    depends_on:
+      identity:
+        condition: service_healthy
+    volumes:
+      - ./sunbird-init/init.sh:/init.sh:ro
+    networks:
+      - poc-sunbird
+
+  oid4vc-service:
+    build:
+      context: ../../../sunbird-rc-core/services/oid4vc-service
+    image: poc-sunbird/oid4vc-service:4639085f
+    container_name: poc-sunbird-oid4vc
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3500:3400"
+    environment:
+      PORT: "3400"
+      PUBLIC_URL: https://emissor.sunbird.test
+      INTERNAL_URL: https://emissor.sunbird.test
+      OFFER_TTL: "86400"
+      CREDENTIAL_SERVICE_BASE_URL: http://credential:3000
+      IDENTITY_BASE_URL: http://identity:3332
+      SCHEMA_BASE_URL: http://credential-schema:3333
+      SESSION_STORE: memory
+      ISSUER_DID: did:web:emissor.sunbird.test
+      OID4VP_ENABLED: "true"
+      DRAFT13_COMPAT_MODE: "false"
+      OID4VP_SIGN_REQUEST: "false"
+      OID4VP_LEGACY_CLIENT_ID_SCHEME: "false"
+      VERIFIER_DID: ""
+      ENABLE_AUTH: "false"
+      JWKS_URI: ""
+      AUTH_ISSUER: ""
+    depends_on:
+      credential:
+        condition: service_healthy
+      sunbird-init:
+        condition: service_completed_successfully
+    networks:
+      - poc-sunbird
+    healthcheck:
+      test: ["CMD-SHELL", "curl -f http://localhost:3400/health || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  gateway:
+    image: nginx:stable
+    container_name: poc-sunbird-gateway
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8444:443"
+    volumes:
+      - ./gateway/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./certs:/certs:ro
+    depends_on:
+      identity:
+        condition: service_healthy
+      credential:
+        condition: service_healthy
+      oid4vc-service:
+        condition: service_healthy
+    networks:
+      poc-sunbird:
+        aliases:
+          - emissor.sunbird.test
+
+networks:
+  poc-sunbird:
+    name: poc-sunbird
+
+volumes:
+  postgres-sunbird-dados:
+    name: postgres-sunbird-dados
+  poc-sunbird-db:
+    name: poc-sunbird-db
+  poc-sunbird-vault-dados:
+    name: poc-sunbird-vault-dados
+  poc-sunbird-vault-chaves:
+    name: poc-sunbird-vault-chaves
