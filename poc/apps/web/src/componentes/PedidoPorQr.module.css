@@ -1,0 +1,16 @@
+.aviso {
+  color: var(--cor-erro);
+  font-weight: 600;
+}
+
+.link {
+  display: flex;
+  gap: var(--espaco-2);
+  align-items: center;
+  margin-top: var(--espaco-2);
+}
+
+.link code {
+  overflow-wrap: anywhere;
+  font-size: 0.8rem;
+}

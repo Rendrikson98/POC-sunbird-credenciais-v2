@@ -1,0 +1,30 @@
+.tabela {
+  width: 100%;
+  margin: var(--espaco-3) 0;
+  border-collapse: collapse;
+  background: var(--cor-superficie);
+}
+
+.tabela th,
+.tabela td {
+  padding: var(--espaco-1) var(--espaco-2);
+  border: 1px solid var(--cor-borda);
+  text-align: left;
+}
+
+.erro {
+  color: var(--cor-erro);
+  font-weight: 600;
+}
+
+.escola {
+  margin: var(--espaco-2) 0;
+  padding: var(--espaco-2) var(--espaco-3);
+  background: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio);
+}
+
+.escola summary {
+  cursor: pointer;
+}

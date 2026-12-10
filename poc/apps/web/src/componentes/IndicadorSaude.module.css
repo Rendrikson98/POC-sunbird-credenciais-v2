@@ -1,0 +1,26 @@
+.indicador {
+  margin-top: var(--espaco-5);
+  padding: var(--espaco-3);
+  background: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio);
+}
+
+.lista {
+  margin: 0;
+  padding-left: var(--espaco-3);
+  list-style: none;
+}
+
+.ok {
+  color: var(--cor-ok);
+}
+
+.erro {
+  color: var(--cor-erro);
+  font-weight: 600;
+}
+
+.detalhe {
+  color: var(--cor-texto-suave);
+}

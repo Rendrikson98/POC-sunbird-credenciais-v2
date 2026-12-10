@@ -1,0 +1,32 @@
+{
+  "name": "@poc/api",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch --env-file-if-exists=../../.env src/main.ts",
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "migrar": "tsx --env-file-if-exists=../../.env src/adaptadores/postgres/migrar.ts",
+    "resgatar": "tsx --env-file-if-exists=../../.env scripts/carteira-teste.ts resgatar",
+    "exportar": "tsx --env-file-if-exists=../../.env scripts/carteira-teste.ts exportar",
+    "apresentar": "tsx --env-file-if-exists=../../.env scripts/carteira-teste.ts apresentar"
+  },
+  "dependencies": {
+    "@poc/contratos": "*",
+    "fastify": "^5.12.8",
+    "fastify-type-provider-zod": "^7.0.0",
+    "kysely": "^0.29.9",
+    "pg": "^8.13.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/pg": "^8.11.0",
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^5.1.2"
+  }
+}

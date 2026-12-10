@@ -1,0 +1,28 @@
+.pagina {
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: var(--espaco-4) var(--espaco-3);
+}
+
+.tabela {
+  width: 100%;
+  margin: var(--espaco-3) 0;
+  border-collapse: collapse;
+  background: var(--cor-superficie);
+}
+
+.tabela th,
+.tabela td {
+  padding: var(--espaco-1) var(--espaco-2);
+  border: 1px solid var(--cor-borda);
+  text-align: left;
+}
+
+.campo {
+  display: block;
+  margin: var(--espaco-2) 0;
+}
+
+.erro {
+  color: var(--cor-erro);
+}

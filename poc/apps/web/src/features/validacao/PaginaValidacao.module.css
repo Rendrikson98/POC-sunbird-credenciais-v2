@@ -1,0 +1,22 @@
+.pagina {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: var(--espaco-4) var(--espaco-3);
+}
+
+.selo {
+  padding: var(--espaco-2) var(--espaco-3);
+  border: 2px solid var(--cor-borda);
+  font-weight: 600;
+}
+
+.valido {
+  color: var(--cor-ok);
+  border-color: var(--cor-ok);
+}
+
+.revogado,
+.alerta {
+  color: var(--cor-erro);
+  border-color: var(--cor-erro);
+}
