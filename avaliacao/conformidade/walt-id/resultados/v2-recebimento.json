@@ -1,0 +1,90 @@
+{
+  "quando": "2026-12-10T21:06:11.919Z",
+  "versao": "1.2.0",
+  "cpf": "90000010138",
+  "offerUrl": "openid-credential-offer://?credential_offer_uri=https%3A%2F%2Femissor.sunbird.test%2Foid4vc%2Foffer%2Fdd649a2c-09f4-48ce-a5bf-ed22903c7748",
+  "walletId": "9e6a5565-af81-48e5-950f-f7f26f1b1a6a",
+  "preparacao": [
+    [
+      "criar carteira",
+      {
+        "status": 201,
+        "corpo": {
+          "walletId": "9e6a5565-af81-48e5-950f-f7f26f1b1a6a"
+        }
+      }
+    ],
+    [
+      "gerar chave",
+      {
+        "status": 201,
+        "corpo": {
+          "keyId": "EFNDu70sLUcUlNu0L8O8n4HXdPjwWLTPQjumc4luUh0",
+          "keyType": "secp256r1"
+        }
+      }
+    ],
+    [
+      "criar did:jwk",
+      {
+        "status": 201,
+        "corpo": {
+          "did": "did:jwk:eyJrdHkiOiJFQyIsImNydiI6IlAtMjU2Iiwia2lkIjoiRUZORHU3MHNMVWNVbE51MEw4TzhuNEhYZFBqd1dMVFBRanVtYzRsdVVoMCIsIngiOiJHclFHWl9QZGtEMDRyODhTQW5Eb1hBSWtyUXdvMFk5Rk9HRHI1VW9MTEVvIiwieSI6Ikp1a25VaU9taDNkRnMyT1VRZENlRTB6RmVvN2UxcWhlaDlUNzRGMm9PZ2sifQ",
+          "document": {
+            "@context": [
+              "https://www.w3.org/ns/did/v1",
+              "https://w3id.org/security/suites/jws-2020/v1"
+            ],
+            "id": "did:jwk:eyJrdHkiOiJFQyIsImNydiI6IlAtMjU2Iiwia2lkIjoiRUZORHU3MHNMVWNVbE51MEw4TzhuNEhYZFBqd1dMVFBRanVtYzRsdVVoMCIsIngiOiJHclFHWl9QZGtEMDRyODhTQW5Eb1hBSWtyUXdvMFk5Rk9HRHI1VW9MTEVvIiwieSI6Ikp1a25VaU9taDNkRnMyT1VRZENlRTB6RmVvN2UxcWhlaDlUNzRGMm9PZ2sifQ",
+            "verificationMethod": [
+              {
+                "id": "did:jwk:eyJrdHkiOiJFQyIsImNydiI6IlAtMjU2Iiwia2lkIjoiRUZORHU3MHNMVWNVbE51MEw4TzhuNEhYZFBqd1dMVFBRanVtYzRsdVVoMCIsIngiOiJHclFHWl9QZGtEMDRyODhTQW5Eb1hBSWtyUXdvMFk5Rk9HRHI1VW9MTEVvIiwieSI6Ikp1a25VaU9taDNkRnMyT1VRZENlRTB6RmVvN2UxcWhlaDlUNzRGMm9PZ2sifQ#0",
+                "type": "JsonWebKey2020",
+                "controller": "did:jwk:eyJrdHkiOiJFQyIsImNydiI6IlAtMjU2Iiwia2lkIjoiRUZORHU3MHNMVWNVbE51MEw4TzhuNEhYZFBqd1dMVFBRanVtYzRsdVVoMCIsIngiOiJHclFHWl9QZGtEMDRyODhTQW5Eb1hBSWtyUXdvMFk5Rk9HRHI1VW9MTEVvIiwieSI6Ikp1a25VaU9taDNkRnMyT1VRZENlRTB6RmVvN2UxcWhlaDlUNzRGMm9PZ2sifQ",
+                "publicKeyJwk": {
+                  "kty": "EC",
+                  "crv": "P-256",
+                  "kid": "EFNDu70sLUcUlNu0L8O8n4HXdPjwWLTPQjumc4luUh0",
+                  "x": "GrQGZ_PdkD04r88SAnDoXAIkrQwo0Y9FOGDr5UoLLEo",
+                  "y": "JuknUiOmh3dFs2OUQdCeE0zFeo7e1qheh9T74F2oOgk"
+                }
+              }
+            ],
+            "assertionMethod": [
+              "did:jwk:eyJrdHkiOiJFQyIsImNydiI6IlAtMjU2Iiwia2lkIjoiRUZORHU3MHNMVWNVbE51MEw4TzhuNEhYZFBqd1dMVFBRanVtYzRsdVVoMCIsIngiOiJHclFHWl9QZGtEMDRyODhTQW5Eb1hBSWtyUXdvMFk5Rk9HRHI1VW9MTEVvIiwieSI6Ikp1a25VaU9taDNkRnMyT1VRZENlRTB6RmVvN2UxcWhlaDlUNzRGMm9PZ2sifQ#0"
+            ],
+            "authentication": [
+              "did:jwk:eyJrdHkiOiJFQyIsImNydiI6IlAtMjU2Iiwia2lkIjoiRUZORHU3MHNMVWNVbE51MEw4TzhuNEhYZFBqd1dMVFBRanVtYzRsdVVoMCIsIngiOiJHclFHWl9QZGtEMDRyODhTQW5Eb1hBSWtyUXdvMFk5Rk9HRHI1VW9MTEVvIiwieSI6Ikp1a25VaU9taDNkRnMyT1VRZENlRTB6RmVvN2UxcWhlaDlUNzRGMm9PZ2sifQ#0"
+            ],
+            "capabilityInvocation": [
+              "did:jwk:eyJrdHkiOiJFQyIsImNydiI6IlAtMjU2Iiwia2lkIjoiRUZORHU3MHNMVWNVbE51MEw4TzhuNEhYZFBqd1dMVFBRanVtYzRsdVVoMCIsIngiOiJHclFHWl9QZGtEMDRyODhTQW5Eb1hBSWtyUXdvMFk5Rk9HRHI1VW9MTEVvIiwieSI6Ikp1a25VaU9taDNkRnMyT1VRZENlRTB6RmVvN2UxcWhlaDlUNzRGMm9PZ2sifQ#0"
+            ],
+            "capabilityDelegation": [
+              "did:jwk:eyJrdHkiOiJFQyIsImNydiI6IlAtMjU2Iiwia2lkIjoiRUZORHU3MHNMVWNVbE51MEw4TzhuNEhYZFBqd1dMVFBRanVtYzRsdVVoMCIsIngiOiJHclFHWl9QZGtEMDRyODhTQW5Eb1hBSWtyUXdvMFk5Rk9HRHI1VW9MTEVvIiwieSI6Ikp1a25VaU9taDNkRnMyT1VRZENlRTB6RmVvN2UxcWhlaDlUNzRGMm9PZ2sifQ#0"
+            ],
+            "keyAgreement": [
+              "did:jwk:eyJrdHkiOiJFQyIsImNydiI6IlAtMjU2Iiwia2lkIjoiRUZORHU3MHNMVWNVbE51MEw4TzhuNEhYZFBqd1dMVFBRanVtYzRsdVVoMCIsIngiOiJHclFHWl9QZGtEMDRyODhTQW5Eb1hBSWtyUXdvMFk5Rk9HRHI1VW9MTEVvIiwieSI6Ikp1a25VaU9taDNkRnMyT1VRZENlRTB6RmVvN2UxcWhlaDlUNzRGMm9PZ2sifQ#0"
+            ]
+          }
+        }
+      }
+    ]
+  ],
+  "http_status": 502,
+  "resposta": {
+    "credentialIds": [],
+    "deferredCredentials": [],
+    "failure": {
+      "target": {
+        "credentialConfigurationId": "did:schema:a2ec61b6-2da0-41cf-b00e-ca7a3dcff8d7"
+      },
+      "stage": "RESPONSE",
+      "notAttempted": []
+    }
+  },
+  "recebeu": false,
+  "cpf_confere": null,
+  "verificador_externo": null,
+  "registro_carteira": null,
+  "logs": "METHOD: GET\nCOMMON HEADERS\n-> Accept: application/json; application/json\n-> User-Agent: walt.id WebDataFetcher\nCONTENT HEADERS\n-> Content-Length: 0\n21:06:10.152021086  INFO [          D-worker-8] :     i.k.c.HttpClient : RESPONSE: 200 OK\nMETHOD: GET\nFROM: https://emissor.sunbird.test/.well-known/openid-configuration\nCOMMON HEADERS\n-> access-control-allow-origin: *\n-> connection: keep-alive\n-> content-length: 333\n-> content-type: application/json; charset=utf-8\n-> date: Thu, 10 Dec 2026 21:06:10 GMT\n-> server: nginx/1.30.8\n-> vary: Origin\n21:06:10.173095267  INFO [          D-worker-8] : i.w.o.w.t.TokenReque : Exchanging pre-authorized code for access token\n21:06:10.176527517  INFO [          D-worker-8] :     i.k.c.HttpClient : REQUEST: https://emissor.sunbird.test/oid4vc/token\nMETHOD: POST\nCOMMON HEADERS\n-> Accept: application/json; application/json\n-> User-Agent: walt.id WebDataFetcher\nCONTENT HEADERS\n-> Content-Length: 171\n-> Content-Type: application/x-www-form-urlencoded\n21:06:10.194169343  INFO [          D-worker-5] :     i.k.c.HttpClient : RESPONSE: 200 OK\nMETHOD: POST\nFROM: https://emissor.sunbird.test/oid4vc/token\nCOMMON HEADERS\n-> access-control-allow-origin: *\n-> connection: keep-alive\n-> content-length: 631\n-> content-type: application/json; charset=utf-8\n-> date: Thu, 10 Dec 2026 21:06:10 GMT\n-> server: nginx/1.30.8\n-> vary: Origin\n21:06:10.197171881  INFO [          D-worker-5] : i.w.o.w.t.TokenReque : Successfully obtained access token - Type: Bearer, Expires in: 300 seconds, Refresh token: none\n21:06:10.203854984  INFO [          D-worker-5] :     i.k.c.HttpClient : REQUEST: https://emissor.sunbird.test/oid4vc/nonce\nMETHOD: POST\nCOMMON HEADERS\n-> Accept: application/json\n-> Content-Type: application/json\n-> User-Agent: walt.id WebDataFetcher\nCONTENT HEADERS\n-> Content-Length: 0\n21:06:10.209009389  INFO [          D-worker-2] :     i.k.c.HttpClient : RESPONSE: 200 OK\nMETHOD: POST\nFROM: https://emissor.sunbird.test/oid4vc/nonce\nCOMMON HEADERS\n-> access-control-allow-origin: *\n-> connection: keep-alive\n-> content-length: 46\n-> content-type: application/json; charset=utf-8\n-> date: Thu, 10 Dec 2026 21:06:10 GMT\n-> server: nginx/1.30.8\n-> vary: Origin\n21:06:10.236512074  INFO [          D-worker-2] :     i.k.c.HttpClient : REQUEST: https://emissor.sunbird.test/oid4vc/credential\nMETHOD: POST\nCOMMON HEADERS\n-> Accept: application/json; application/json\n-> Authorization: Bearer eyJ0eXAiOiJhdCtqd3QiLCJhbGciOiJFUzI1NiIsImtpZCI6ImRpZDp3ZWI6ZW1pc3Nvci5zdW5iaXJkLnRlc3Qjand0LWtleS0xIn0.eyJpc3MiOiJodHRwczovL2VtaXNzb3Iuc3VuYmlyZC50ZXN0IiwiYXVkIjoiaHR0cHM6Ly9lbWlzc29yLnN1bmJpcmQudGVzdCIsImlhdCI6MTc5NjkzNjc3MCwiZXhwIjoxNzk2OTM3MDcwLCJzdWIiOiJkZDY0OWEyYy0wOWY0LTQ4Y2UtYTViZi1lZDIyOTAzYzc3NDgiLCJjcmVkZW50aWFsX2NvbmZpZ3VyYXRpb25faWQiOiJkaWQ6c2NoZW1hOmEyZWM2MWI2LTJkYTAtNDFjZi1iMDBlLWNhN2EzZGNmZjhkNyJ9.sq5y88EROtc7M5NCKe_YwvASDKWhHgpDtO2C-YI9xo8oR6O9fU86G3jSNcxTCn66BBFnU0471-INhDaIVGmNQg\n-> User-Agent: walt.id WebDataFetcher\nCONTENT HEADERS\n-> Content-Length: 653\n-> Content-Type: application/json\n21:06:10.339426947  INFO [          D-worker-6] :     i.k.c.HttpClient : RESPONSE: 200 OK\nMETHOD: POST\nFROM: https://emissor.sunbird.test/oid4vc/credential\nCOMMON HEADERS\n-> access-control-allow-origin: *\n-> connection: keep-alive\n-> content-length: 3834\n-> content-type: application/json; charset=utf-8\n-> date: Thu, 10 Dec 2026 21:06:10 GMT\n-> server: nginx/1.30.8\n-> vary: Origin\n21:06:10.355615357  INFO [          D-worker-8] :    i.k.s.Application : 502 Bad Gateway: POST - /wallet/9e6a5565-af81-48e5-950f-f7f26f1b1a6a/credentials/receive in 622ms\n21:06:11.917507  INFO [          D-worker-5] :    i.k.s.Application : 200 OK: GET - /wallet/9e6a5565-af81-48e5-950f-f7f26f1b1a6a/credentials in 38ms\n"
+}

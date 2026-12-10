@@ -1,0 +1,70 @@
+{
+  "id": "did:rcw:1ee9b83f-758d-4a71-8a10-8a080c2de588",
+  "type": [
+    "VerifiableCredential",
+    "CertificadoConclusao"
+  ],
+  "proof": {
+    "type": "Ed25519Signature2020",
+    "created": "2026-12-10T21:03:44Z",
+    "proofValue": "z3v2ezPjapzWBTjC6PGCvr6tiWJmRiGNKjo35SNWUFw9XjLUPt1YeeQrwxpXGRBMgnBuSWb34MSACiGGbchAryUFR",
+    "proofPurpose": "assertionMethod",
+    "verificationMethod": "did:web:emissor.sunbird.test#key-0"
+  },
+  "issuer": "did:web:emissor.sunbird.test",
+  "@context": [
+    "https://www.w3.org/2018/credentials/v1",
+    "https://emissor.sunbird.test/contexts/CertificadoConclusao",
+    "https://w3id.org/security/suites/ed25519-2020/v1"
+  ],
+  "issuanceDate": "2026-12-10T21:03:44.079Z",
+  "credentialStatus": {
+    "id": "did:rcw:4d665081-72b3-44a3-a54c-f96096ac96d0#15628",
+    "type": "RevocationList2020Status",
+    "revocationListIndex": "15628",
+    "revocationListCredential": "did:rcw:4d665081-72b3-44a3-a54c-f96096ac96d0"
+  },
+  "credentialSubject": {
+    "id": "did:jwk:eyJrdHkiOiJFQyIsIngiOiJualZJMWFSTEJJWkw5aFpHYkdmWDJlNHBIdzZHak9kbHFmZmVCZUwwRG1zIiwieSI6IkwzX1k5ZC1MWVdoVklFelpHanY0bktfYW93MVFZNzNCVFNzdXVMbE43bHciLCJjcnYiOiJQLTI1NiJ9",
+    "cpf": "91000001326",
+    "etapa": "Ensino Fundamental",
+    "serie": "9º ano",
+    "turma": "9º ano A (manhã)",
+    "turno": "Manhã",
+    "escola": "Escola Estadual Carmo",
+    "estado": "Pernambuco",
+    "anoLetivo": 2025,
+    "historico": [
+      {
+        "etapa": "Ensino Fundamental",
+        "serie": "9º ano",
+        "escola": "Escola Estadual Carmo",
+        "anoLetivo": 2025,
+        "frequencia": 98.3,
+        "disciplinas": [
+          {
+            "nota": 9,
+            "disciplina": "Ciências"
+          },
+          {
+            "nota": 9.3,
+            "disciplina": "História"
+          },
+          {
+            "nota": 8.4,
+            "disciplina": "Língua Portuguesa"
+          },
+          {
+            "nota": 8.7,
+            "disciplina": "Matemática"
+          }
+        ]
+      }
+    ],
+    "municipio": "Olinda",
+    "nomeCompleto": "Aluno Carga C000013",
+    "dataConclusao": "2025-12-12",
+    "dataNascimento": "2010-01-13",
+    "numeroMatricula": "2025-000213"
+  }
+}

@@ -1,0 +1,11 @@
+conjunto,componente,sloc_declarativo,sloc_imperativo,sloc_total,pct_declarativo,pct_imperativo
+POC,carteira,39,529,568,6.9,93.1
+POC,emissao,192,2324,2516,7.6,92.4
+POC,suporte,160,3319,3479,4.6,95.4
+POC,verificador,72,931,1003,7.2,92.8
+POC,TOTAL,463,7103,7566,6.1,93.9
+SUNBIRD,credential-schema,46,1797,1843,2.5,97.5
+SUNBIRD,credentials-service,43,3403,3446,1.2,98.8
+SUNBIRD,identity-service,13,2406,2419,0.5,99.5
+SUNBIRD,oid4vc-service,0,2093,2093,0.0,100.0
+SUNBIRD,TOTAL,102,9699,9801,1.0,99.0

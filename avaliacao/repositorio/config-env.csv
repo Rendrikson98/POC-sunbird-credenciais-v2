@@ -1,0 +1,10 @@
+servico,variavel,valor_poc,padrao_sunbird,motivo
+identity,WEB_DID_BASE_URL,https://emissor.sunbird.test,http://localhost:3332 (.env.poc),did:web público atrás do gateway HTTPS (S11)
+identity,VAULT_TOKEN,poc-sunbird-identity,vazio (.env.poc),token fixo criado pelo vault-init (S16)
+identity,NODE_EXTRA_CA_CERTS,/certs/cert.pem,não definida,confiar no certificado de teste do gateway (S19)
+credential,STATUS_LIST_ENABLED,true,false (.env.poc; o compose upstream usa false se vazio),emitir com credentialStatus RevocationList2020
+credential,NODE_EXTRA_CA_CERTS,/certs/cert.pem,não definida,resolver o contexto em https://emissor.sunbird.test (S19)
+oid4vc,PUBLIC_URL,https://emissor.sunbird.test,http://localhost:3400,URL pública do emissor
+oid4vc,INTERNAL_URL,https://emissor.sunbird.test,http://oid4vc-service:3400,contexto da credencial acessível de fora do Docker (S19)
+oid4vc,OFFER_TTL,86400,600 (padrão do código),validade da oferta igual à da POC Inji (S21)
+oid4vc,ISSUER_DID,did:web:emissor.sunbird.test,vazio,emissor fixo da POC

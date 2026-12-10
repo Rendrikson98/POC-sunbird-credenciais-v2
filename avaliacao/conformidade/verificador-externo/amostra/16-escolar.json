@@ -1,0 +1,72 @@
+{
+  "id": "did:rcw:76527fc7-0412-4f47-9788-2697fc03b73f",
+  "type": [
+    "VerifiableCredential",
+    "CredencialEscolar"
+  ],
+  "proof": {
+    "type": "Ed25519Signature2020",
+    "created": "2026-12-10T21:03:41Z",
+    "proofValue": "zXg7MXaZ3P1a74YFZYr7G5LaGbNtEErKD2dWWaGYNPAmRfwYb3v6YX4t6GzQM6Q3jQsHCBVRXH1fBqCNNH6rTegy",
+    "proofPurpose": "assertionMethod",
+    "verificationMethod": "did:web:emissor.sunbird.test#key-0"
+  },
+  "issuer": "did:web:emissor.sunbird.test",
+  "@context": [
+    "https://www.w3.org/2018/credentials/v1",
+    "https://emissor.sunbird.test/contexts/CredencialEscolar",
+    "https://w3id.org/security/suites/ed25519-2020/v1"
+  ],
+  "issuanceDate": "2026-12-10T21:03:41.597Z",
+  "credentialStatus": {
+    "id": "did:rcw:4d665081-72b3-44a3-a54c-f96096ac96d0#15606",
+    "type": "RevocationList2020Status",
+    "revocationListIndex": "15606",
+    "revocationListCredential": "did:rcw:4d665081-72b3-44a3-a54c-f96096ac96d0"
+  },
+  "credentialSubject": {
+    "id": "did:jwk:eyJrdHkiOiJFQyIsIngiOiJXV3Zqclg5NHpGUXM0bUNsWFNUb0l3Nk1IcFBhOVhMY3ZhV0Fxb2xHWFhrIiwieSI6Ijk4MGx2enBOYUo5YWJSQ1JpajUxUzFYMWluWXY1aEo4UF9XYkVGeVdMd0EiLCJjcnYiOiJQLTI1NiJ9",
+    "cpf": "90000001651",
+    "etapa": "Ensino Fundamental",
+    "serie": "8º ano",
+    "turma": "8º ano B (tarde)",
+    "turno": "Tarde",
+    "escola": "Escola Municipal Jaraguá",
+    "estado": "Alagoas",
+    "anoLetivo": 2026,
+    "historico": [
+      {
+        "etapa": "Ensino Fundamental",
+        "serie": "8º ano",
+        "escola": "Escola Municipal Jaraguá",
+        "anoLetivo": 2026,
+        "frequencia": 97.9,
+        "disciplinas": [
+          {
+            "nota": 6.1,
+            "disciplina": "Ciências"
+          },
+          {
+            "nota": 6.4,
+            "disciplina": "História"
+          },
+          {
+            "nota": 5.5,
+            "disciplina": "Língua Portuguesa"
+          },
+          {
+            "nota": 5.8,
+            "disciplina": "Matemática"
+          }
+        ]
+      }
+    ],
+    "municipio": "Maceió",
+    "validoAte": "2026-12-31T23:59:59Z",
+    "nomeCompleto": "Aluno Carga A000016",
+    "dataNascimento": "2013-04-16",
+    "numeroMatricula": "2026-000016",
+    "situacaoMatricula": "ATIVA",
+    "historicoConsolidadoEm": "2026-12-10T21:03:33Z"
+  }
+}

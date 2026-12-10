@@ -1,0 +1,6 @@
+{
+  "@context": {
+    "@vocab": "https://emissor.sunbird.test/vocab#",
+    "CertificadoConclusao": "https://emissor.sunbird.test/vocab#CertificadoConclusao"
+  }
+}

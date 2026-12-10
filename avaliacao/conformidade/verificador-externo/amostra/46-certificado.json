@@ -1,0 +1,70 @@
+{
+  "id": "did:rcw:a54cb361-4638-40e4-92ec-165838eaecfd",
+  "type": [
+    "VerifiableCredential",
+    "CertificadoConclusao"
+  ],
+  "proof": {
+    "type": "Ed25519Signature2020",
+    "created": "2026-12-10T21:03:45Z",
+    "proofValue": "z5vEwkAtNduUwiwxq4kCKyV3PfrMdaLFuGJB2R3VNPEWaJ6wzr9oKxvyKe3LWPkBWz3ouFfWx4DAbykjcEPRLZycA",
+    "proofPurpose": "assertionMethod",
+    "verificationMethod": "did:web:emissor.sunbird.test#key-0"
+  },
+  "issuer": "did:web:emissor.sunbird.test",
+  "@context": [
+    "https://www.w3.org/2018/credentials/v1",
+    "https://emissor.sunbird.test/contexts/CertificadoConclusao",
+    "https://w3id.org/security/suites/ed25519-2020/v1"
+  ],
+  "issuanceDate": "2026-12-10T21:03:45.796Z",
+  "credentialStatus": {
+    "id": "did:rcw:4d665081-72b3-44a3-a54c-f96096ac96d0#15636",
+    "type": "RevocationList2020Status",
+    "revocationListIndex": "15636",
+    "revocationListCredential": "did:rcw:4d665081-72b3-44a3-a54c-f96096ac96d0"
+  },
+  "credentialSubject": {
+    "id": "did:jwk:eyJrdHkiOiJFQyIsIngiOiJRamJYeTZfdU4tS2t3QWNHei0tRV9JX3RBNmtlcHdia0YzVWFiYTRoUXdvIiwieSI6Ikp2UWdQb1JrbDFCRnNEY1FSUl81UHZ1Zlc2UjVWaWFJNUhrWUY3VWRrR2ciLCJjcnYiOiJQLTI1NiJ9",
+    "cpf": "91000002136",
+    "etapa": "Ensino Fundamental",
+    "serie": "9º ano",
+    "turma": "9º ano A (manhã)",
+    "turno": "Manhã",
+    "escola": "Escola Municipal Jaraguá",
+    "estado": "Alagoas",
+    "anoLetivo": 2025,
+    "historico": [
+      {
+        "etapa": "Ensino Fundamental",
+        "serie": "9º ano",
+        "escola": "Escola Municipal Jaraguá",
+        "anoLetivo": 2025,
+        "frequencia": 97.2,
+        "disciplinas": [
+          {
+            "nota": 9.6,
+            "disciplina": "Ciências"
+          },
+          {
+            "nota": 9.9,
+            "disciplina": "História"
+          },
+          {
+            "nota": 9,
+            "disciplina": "Língua Portuguesa"
+          },
+          {
+            "nota": 9.3,
+            "disciplina": "Matemática"
+          }
+        ]
+      }
+    ],
+    "municipio": "Maceió",
+    "nomeCompleto": "Aluno Carga C000021",
+    "dataConclusao": "2025-12-12",
+    "dataNascimento": "2010-09-21",
+    "numeroMatricula": "2025-000221"
+  }
+}

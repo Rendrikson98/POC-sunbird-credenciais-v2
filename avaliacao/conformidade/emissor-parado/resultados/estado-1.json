@@ -1,0 +1,1195 @@
+{
+ "estado": 1,
+ "fonte": "ao vivo",
+ "containers": {
+  "credential": "running",
+  "gateway": "running",
+  "identity": "running",
+  "oid4vc-service": "running"
+ },
+ "errosDeFonte": {},
+ "agregado": {
+  "assinatura": {
+   "contagem": {
+    "ok": 52
+   },
+   "motivos": {
+    "ok": "ok"
+   }
+  },
+  "revogacao": {
+   "contagem": {
+    "ok": 50,
+    "n/a": 2
+   },
+   "motivos": {
+    "ok": "revogada",
+    "n/a": "adulterada (vale só a assinatura)"
+   }
+  },
+  "verifyAssinatura": {
+   "contagem": {
+    "ok": 52
+   },
+   "motivos": {
+    "ok": "{\"revoked\":\"NOK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   }
+  },
+  "verifyRevogacao": {
+   "contagem": {
+    "ok": 50,
+    "n/a": 2
+   },
+   "motivos": {
+    "ok": "revogada",
+    "n/a": "adulterada"
+   }
+  }
+ },
+ "itens": [
+  {
+   "arquivo": "01-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": true,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"NOK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "revogada"
+   }
+  },
+  {
+   "arquivo": "02-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": true,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"NOK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "revogada"
+   }
+  },
+  {
+   "arquivo": "03-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": true,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"NOK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "revogada"
+   }
+  },
+  {
+   "arquivo": "04-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": true,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"NOK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "revogada"
+   }
+  },
+  {
+   "arquivo": "05-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": true,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"NOK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "revogada"
+   }
+  },
+  {
+   "arquivo": "06-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"OK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   }
+  },
+  {
+   "arquivo": "07-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"OK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   }
+  },
+  {
+   "arquivo": "08-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"OK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   }
+  },
+  {
+   "arquivo": "09-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"OK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   }
+  },
+  {
+   "arquivo": "10-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"OK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   }
+  },
+  {
+   "arquivo": "11-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"OK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   }
+  },
+  {
+   "arquivo": "12-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"OK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   }
+  },
+  {
+   "arquivo": "13-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"OK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   }
+  },
+  {
+   "arquivo": "14-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"OK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   }
+  },
+  {
+   "arquivo": "15-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"OK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   }
+  },
+  {
+   "arquivo": "16-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"OK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   }
+  },
+  {
+   "arquivo": "17-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"OK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   }
+  },
+  {
+   "arquivo": "18-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"OK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   }
+  },
+  {
+   "arquivo": "19-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"OK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   }
+  },
+  {
+   "arquivo": "20-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"OK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   }
+  },
+  {
+   "arquivo": "21-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"OK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   }
+  },
+  {
+   "arquivo": "22-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"OK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   }
+  },
+  {
+   "arquivo": "23-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"OK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   }
+  },
+  {
+   "arquivo": "24-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"OK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   }
+  },
+  {
+   "arquivo": "25-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"OK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   }
+  },
+  {
+   "arquivo": "26-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": true,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"NOK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "revogada"
+   }
+  },
+  {
+   "arquivo": "27-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": true,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"NOK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "revogada"
+   }
+  },
+  {
+   "arquivo": "28-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": true,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"NOK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "revogada"
+   }
+  },
+  {
+   "arquivo": "29-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": true,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"NOK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "revogada"
+   }
+  },
+  {
+   "arquivo": "30-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": true,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"NOK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "revogada"
+   }
+  },
+  {
+   "arquivo": "31-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"OK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   }
+  },
+  {
+   "arquivo": "32-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"OK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   }
+  },
+  {
+   "arquivo": "33-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"OK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   }
+  },
+  {
+   "arquivo": "34-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"OK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   }
+  },
+  {
+   "arquivo": "35-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"OK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   }
+  },
+  {
+   "arquivo": "36-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"OK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   }
+  },
+  {
+   "arquivo": "37-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"OK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   }
+  },
+  {
+   "arquivo": "38-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"OK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   }
+  },
+  {
+   "arquivo": "39-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"OK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   }
+  },
+  {
+   "arquivo": "40-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"OK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   }
+  },
+  {
+   "arquivo": "41-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"OK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   }
+  },
+  {
+   "arquivo": "42-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"OK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   }
+  },
+  {
+   "arquivo": "43-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"OK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   }
+  },
+  {
+   "arquivo": "44-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"OK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   }
+  },
+  {
+   "arquivo": "45-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"OK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   }
+  },
+  {
+   "arquivo": "46-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"OK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   }
+  },
+  {
+   "arquivo": "47-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"OK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   }
+  },
+  {
+   "arquivo": "48-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"OK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   }
+  },
+  {
+   "arquivo": "49-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"OK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   }
+  },
+  {
+   "arquivo": "50-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"OK\",\"expired\":\"OK\",\"proof\":\"OK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "ok",
+    "motivo": "nao_revogada"
+   }
+  },
+  {
+   "arquivo": "51-adulterada-proofvalue.json",
+   "tipo": "escolar",
+   "adulterada": "proofValue alterado",
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "assinatura Ed25519 não confere"
+   },
+   "revogacao": {
+    "r": "n/a",
+    "motivo": "adulterada (vale só a assinatura)"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"OK\",\"expired\":\"OK\",\"proof\":\"NOK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "n/a",
+    "motivo": "adulterada"
+   }
+  },
+  {
+   "arquivo": "52-adulterada-nome.json",
+   "tipo": "escolar",
+   "adulterada": "credentialSubject.nomeCompleto alterado",
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "assinatura Ed25519 não confere"
+   },
+   "revogacao": {
+    "r": "n/a",
+    "motivo": "adulterada (vale só a assinatura)"
+   },
+   "verifyAssinatura": {
+    "r": "ok",
+    "motivo": "{\"revoked\":\"OK\",\"expired\":\"OK\",\"proof\":\"NOK\"}"
+   },
+   "verifyRevogacao": {
+    "r": "n/a",
+    "motivo": "adulterada"
+   }
+  }
+ ]
+}

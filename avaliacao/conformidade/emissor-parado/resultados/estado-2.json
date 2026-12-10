@@ -1,0 +1,1195 @@
+{
+ "estado": 2,
+ "fonte": "ao vivo",
+ "containers": {
+  "credential": "exited",
+  "gateway": "running",
+  "identity": "running",
+  "oid4vc-service": "running"
+ },
+ "errosDeFonte": {
+  "did:rcw:4d665081-72b3-44a3-a54c-f96096ac96d0": "timeout"
+ },
+ "agregado": {
+  "assinatura": {
+   "contagem": {
+    "ok": 52
+   },
+   "motivos": {
+    "ok": "ok"
+   }
+  },
+  "revogacao": {
+   "contagem": {
+    "indisponivel": 50,
+    "n/a": 2
+   },
+   "motivos": {
+    "indisponivel": "status list: timeout",
+    "n/a": "adulterada (vale só a assinatura)"
+   }
+  },
+  "verifyAssinatura": {
+   "contagem": {
+    "indisponivel": 52
+   },
+   "motivos": {
+    "indisponivel": "HTTP ECONNREFUSED"
+   }
+  },
+  "verifyRevogacao": {
+   "contagem": {
+    "indisponivel": 52
+   },
+   "motivos": {
+    "indisponivel": "HTTP ECONNREFUSED"
+   }
+  }
+ },
+ "itens": [
+  {
+   "arquivo": "01-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": true,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "02-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": true,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "03-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": true,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "04-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": true,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "05-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": true,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "06-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "07-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "08-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "09-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "10-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "11-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "12-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "13-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "14-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "15-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "16-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "17-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "18-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "19-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "20-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "21-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "22-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "23-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "24-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "25-escolar.json",
+   "tipo": "escolar",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "26-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": true,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "27-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": true,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "28-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": true,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "29-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": true,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "30-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": true,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "31-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "32-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "33-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "34-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "35-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "36-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "37-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "38-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "39-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "40-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "41-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "42-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "43-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "44-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "45-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "46-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "47-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "48-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "49-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "50-certificado.json",
+   "tipo": "certificado",
+   "adulterada": null,
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacao": {
+    "r": "indisponivel",
+    "motivo": "status list: timeout"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "51-adulterada-proofvalue.json",
+   "tipo": "escolar",
+   "adulterada": "proofValue alterado",
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "assinatura Ed25519 não confere"
+   },
+   "revogacao": {
+    "r": "n/a",
+    "motivo": "adulterada (vale só a assinatura)"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  },
+  {
+   "arquivo": "52-adulterada-nome.json",
+   "tipo": "escolar",
+   "adulterada": "credentialSubject.nomeCompleto alterado",
+   "revogada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "assinatura Ed25519 não confere"
+   },
+   "revogacao": {
+    "r": "n/a",
+    "motivo": "adulterada (vale só a assinatura)"
+   },
+   "verifyRevogacao": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   },
+   "verifyAssinatura": {
+    "r": "indisponivel",
+    "motivo": "HTTP ECONNREFUSED"
+   }
+  }
+ ]
+}

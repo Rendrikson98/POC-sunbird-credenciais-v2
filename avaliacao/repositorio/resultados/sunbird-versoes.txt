@@ -1,0 +1,4 @@
+base_upstream=6bac77b73007e2334fe3cf001b7fb8b23d678d74
+head_poc_local=4639085f432ddca05488e396328d2cbef3b64da8
+descricao=v2.1.0-8-g4639085f
+arvore_suja_arquivos=0

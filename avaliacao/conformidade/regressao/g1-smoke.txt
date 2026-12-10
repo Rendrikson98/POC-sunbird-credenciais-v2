@@ -1,0 +1,30 @@
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+     execution: local
+        script: cenarios/g1.js
+        output: -
+     scenarios: (100.00%) 1 scenario, 20 max VUs, 1m0s max duration (incl. graceful stop):
+              * g1_resgate: 0.50 iterations/s for 30s (maxVUs: 2-20, gracefulStop: 30s)
+time="2026-12-10T18:12:05-03:00" level=info msg="G1: 15 de 20 resgates da amostra já constam como recebidos na api." source=console
+g1 / perfil smoke
+duração do teste: 30.22 s
+Tempos (ms): média / med / p90 / p95 / p99 / máx
+  fluxo_g1_resgate_ms                    91.87 / 88.00 / 95.80 / 115 / 149 / 157
+  http_req_duration                      16.37 / 5.33 / 64.98 / 68.53 / 80.53 / 140
+Contadores e taxas
+  checks                                 100.00 %
+  data_received                          129146 (4273/s)
+  data_sent                              36358 (1203/s)
+  fluxo_g1_resgate_ok                    100.00 %
+  g1_credencial_trocada                  0.00 (0.00/s)
+  http_req_failed                        0.00 %
+  http_reqs                              95.00 (3.14/s)
+  iterations                             15.00 (0.50/s)
+Thresholds
+  OK     fluxo_g1_resgate_ms  p(95)<2000
+  OK     fluxo_g1_resgate_ok  rate>0.99
+  OK     http_req_failed  rate<0.01
+RESULTADO: sem thresholds violados

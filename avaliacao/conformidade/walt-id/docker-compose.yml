@@ -1,0 +1,25 @@
+# Carteiras walt.id para o teste de interoperabilidade com o Sunbird RC (tags fixas 1.2.0, as mesmas da POC Sunbird v1, A16).
+# Entram na rede da POC (poc-sunbird), onde o gateway responde como emissor.sunbird.test:443, o mesmo nome que o oid4vc-service
+# anuncia no metadata e no did:web. O certificado da POC entra no truststore da JVM (preparar.sh), sem desligar o TLS.
+# Projeto próprio e portas do host 7101/7106 (as 7001/7006 podem estar com a avaliação da POC Inji).
+name: poc-sunbird-v2-waltid
+services:
+  wallet-api2:
+    image: waltid/wallet-api2:1.2.0
+    ports: ["127.0.0.1:7106:7006"]
+    networks: [poc-sunbird]
+    volumes:
+      - ./config-v2:/waltid-wallet-api2/config
+      - ./data/wallet-api2:/waltid-wallet-api2/data
+      - ./.tls/cacerts:/opt/java/openjdk/lib/security/cacerts:ro
+  wallet-api:  # v1 legado (deprecado)
+    image: waltid/wallet-api:1.2.0
+    ports: ["127.0.0.1:7101:7001"]
+    networks: [poc-sunbird]
+    volumes:
+      - ./config-v1:/waltid-wallet-api/config
+      - ./data/wallet-api:/waltid-wallet-api/data
+      - ./.tls/cacerts:/opt/java/openjdk/lib/security/cacerts:ro
+networks:
+  poc-sunbird:
+    external: true

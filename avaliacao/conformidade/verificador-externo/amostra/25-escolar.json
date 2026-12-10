@@ -1,0 +1,72 @@
+{
+  "id": "did:rcw:7b367f8b-5ec5-45b1-8d70-c1ebac3b781c",
+  "type": [
+    "VerifiableCredential",
+    "CredencialEscolar"
+  ],
+  "proof": {
+    "type": "Ed25519Signature2020",
+    "created": "2026-12-10T21:03:42Z",
+    "proofValue": "z36ZrkVZxEQmRGb4C2GaPaExjCsq2hHwH2GuTmx2K36jGovQuxHpXdED2UtapnXjbCWGREXRookkitiBpHpSD2zpJ",
+    "proofPurpose": "assertionMethod",
+    "verificationMethod": "did:web:emissor.sunbird.test#key-0"
+  },
+  "issuer": "did:web:emissor.sunbird.test",
+  "@context": [
+    "https://www.w3.org/2018/credentials/v1",
+    "https://emissor.sunbird.test/contexts/CredencialEscolar",
+    "https://w3id.org/security/suites/ed25519-2020/v1"
+  ],
+  "issuanceDate": "2026-12-10T21:03:42.529Z",
+  "credentialStatus": {
+    "id": "did:rcw:4d665081-72b3-44a3-a54c-f96096ac96d0#15615",
+    "type": "RevocationList2020Status",
+    "revocationListIndex": "15615",
+    "revocationListCredential": "did:rcw:4d665081-72b3-44a3-a54c-f96096ac96d0"
+  },
+  "credentialSubject": {
+    "id": "did:jwk:eyJrdHkiOiJFQyIsIngiOiI0bHRkRTNTeHVJczVSUTh0M19jMlZhNHQ2YVYtZjgwei04bTJhYnRFdmVNIiwieSI6InZjQXRoTmV0cVBpdjkwTUljM1ZTTUVMeHVIek9HNFczVGs0RWQ3VTh5bUEiLCJjcnYiOiJQLTI1NiJ9",
+    "cpf": "90000002542",
+    "etapa": "Ensino Fundamental",
+    "serie": "4º ano",
+    "turma": "4º ano A (manhã)",
+    "turno": "Manhã",
+    "escola": "Escola Municipal Monteiro Lobato",
+    "estado": "Alagoas",
+    "anoLetivo": 2026,
+    "historico": [
+      {
+        "etapa": "Ensino Fundamental",
+        "serie": "4º ano",
+        "escola": "Escola Municipal Monteiro Lobato",
+        "anoLetivo": 2026,
+        "frequencia": 96.7,
+        "disciplinas": [
+          {
+            "nota": 7.4,
+            "disciplina": "Ciências"
+          },
+          {
+            "nota": 7.7,
+            "disciplina": "História"
+          },
+          {
+            "nota": 6.8,
+            "disciplina": "Língua Portuguesa"
+          },
+          {
+            "nota": 7.1,
+            "disciplina": "Matemática"
+          }
+        ]
+      }
+    ],
+    "municipio": "Maceió",
+    "validoAte": "2026-12-31T23:59:59Z",
+    "nomeCompleto": "Aluno Carga A000025",
+    "dataNascimento": "2013-01-25",
+    "numeroMatricula": "2026-000025",
+    "situacaoMatricula": "ATIVA",
+    "historicoConsolidadoEm": "2026-12-10T21:03:33Z"
+  }
+}

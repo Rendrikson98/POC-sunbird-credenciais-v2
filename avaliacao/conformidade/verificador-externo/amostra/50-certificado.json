@@ -1,0 +1,70 @@
+{
+  "id": "did:rcw:86d79d48-e50f-45b0-931a-293d0b0572a4",
+  "type": [
+    "VerifiableCredential",
+    "CertificadoConclusao"
+  ],
+  "proof": {
+    "type": "Ed25519Signature2020",
+    "created": "2026-12-10T21:03:46Z",
+    "proofValue": "zocMgbFFWBd3zCm1XcpK4ELt6gPSmHLt9ceuam3rLpvbx1dderowQRsZUuvTciyq31N7qRT5BfeeRPJJJaQXGsMZ",
+    "proofPurpose": "assertionMethod",
+    "verificationMethod": "did:web:emissor.sunbird.test#key-0"
+  },
+  "issuer": "did:web:emissor.sunbird.test",
+  "@context": [
+    "https://www.w3.org/2018/credentials/v1",
+    "https://emissor.sunbird.test/contexts/CertificadoConclusao",
+    "https://w3id.org/security/suites/ed25519-2020/v1"
+  ],
+  "issuanceDate": "2026-12-10T21:03:46.268Z",
+  "credentialStatus": {
+    "id": "did:rcw:4d665081-72b3-44a3-a54c-f96096ac96d0#15640",
+    "type": "RevocationList2020Status",
+    "revocationListIndex": "15640",
+    "revocationListCredential": "did:rcw:4d665081-72b3-44a3-a54c-f96096ac96d0"
+  },
+  "credentialSubject": {
+    "id": "did:jwk:eyJrdHkiOiJFQyIsIngiOiItd1E0aFNpSEdrNkJyQXJYaHFINU1jNTFMSUctc01tdkRlZl9vZDJ5aUR3IiwieSI6IjdwZU11ZUhaV01yRjFQWjctVExQSGN4cmMyaEg4OHRNMnljUWlmSWdLbWsiLCJjcnYiOiJQLTI1NiJ9",
+    "cpf": "91000002560",
+    "etapa": "Ensino Fundamental",
+    "serie": "9º ano",
+    "turma": "9º ano A (manhã)",
+    "turno": "Manhã",
+    "escola": "Escola Estadual Agreste Verde",
+    "estado": "Alagoas",
+    "anoLetivo": 2025,
+    "historico": [
+      {
+        "etapa": "Ensino Fundamental",
+        "serie": "9º ano",
+        "escola": "Escola Estadual Agreste Verde",
+        "anoLetivo": 2025,
+        "frequencia": 96.7,
+        "disciplinas": [
+          {
+            "nota": 7.4,
+            "disciplina": "Ciências"
+          },
+          {
+            "nota": 7.7,
+            "disciplina": "História"
+          },
+          {
+            "nota": 6.8,
+            "disciplina": "Língua Portuguesa"
+          },
+          {
+            "nota": 7.1,
+            "disciplina": "Matemática"
+          }
+        ]
+      }
+    ],
+    "municipio": "Arapiraca",
+    "nomeCompleto": "Aluno Carga C000025",
+    "dataConclusao": "2025-12-12",
+    "dataNascimento": "2010-01-25",
+    "numeroMatricula": "2025-000225"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "did:rcw:d1e723a5-8484-4e41-9365-89f03584e763",
+  "type": [
+    "VerifiableCredential",
+    "CertificadoConclusao"
+  ],
+  "proof": {
+    "type": "Ed25519Signature2020",
+    "created": "2026-12-10T21:03:45Z",
+    "proofValue": "z5amESGa6NubaTfAkbmFgheuwfN6mk3VpcR7iMkhqSAXm79q6fJo74yyDEAAX2Kpqj311FxBmu675quccT3yETFta",
+    "proofPurpose": "assertionMethod",
+    "verificationMethod": "did:web:emissor.sunbird.test#key-0"
+  },
+  "issuer": "did:web:emissor.sunbird.test",
+  "@context": [
+    "https://www.w3.org/2018/credentials/v1",
+    "https://emissor.sunbird.test/contexts/CertificadoConclusao",
+    "https://w3id.org/security/suites/ed25519-2020/v1"
+  ],
+  "issuanceDate": "2026-12-10T21:03:44.331Z",
+  "credentialStatus": {
+    "id": "did:rcw:4d665081-72b3-44a3-a54c-f96096ac96d0#15630",
+    "type": "RevocationList2020Status",
+    "revocationListIndex": "15630",
+    "revocationListCredential": "did:rcw:4d665081-72b3-44a3-a54c-f96096ac96d0"
+  },
+  "credentialSubject": {
+    "id": "did:jwk:eyJrdHkiOiJFQyIsIngiOiJ2UF9rRVFYVjhmdE5hWjVvRnZENXU0R2tNUWJCMmRybmdlbU9BRjVWelN3IiwieSI6InVFRXRTVjFBSEtxWmt1MU9Na2ZYd0lIQWxjMjB3SUFoRXd6Tk1QbG9rcUkiLCJjcnYiOiJQLTI1NiJ9",
+    "cpf": "91000001598",
+    "etapa": "Ensino Fundamental",
+    "serie": "9º ano",
+    "turma": "9º ano A (manhã)",
+    "turno": "Manhã",
+    "escola": "Escola Estadual Paulista",
+    "estado": "São Paulo",
+    "anoLetivo": 2025,
+    "historico": [
+      {
+        "etapa": "Ensino Fundamental",
+        "serie": "9º ano",
+        "escola": "Escola Estadual Paulista",
+        "anoLetivo": 2025,
+        "frequencia": 98.1,
+        "disciplinas": [
+          {
+            "nota": 5.4,
+            "disciplina": "Ciências"
+          },
+          {
+            "nota": 5.7,
+            "disciplina": "História"
+          },
+          {
+            "nota": 9.8,
+            "disciplina": "Língua Portuguesa"
+          },
+          {
+            "nota": 5.1,
+            "disciplina": "Matemática"
+          }
+        ]
+      }
+    ],
+    "municipio": "São Paulo",
+    "nomeCompleto": "Aluno Carga C000015",
+    "dataConclusao": "2025-12-12",
+    "dataNascimento": "2010-03-15",
+    "numeroMatricula": "2025-000215"
+  }
+}

@@ -1,0 +1,4 @@
+cloc=2.12
+lizard=1.26.1
+node=v22.23.5
+git=git version 2.40.0.windows.1

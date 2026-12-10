@@ -1,0 +1,26 @@
+{
+  "id": "did:rcw:4d665081-72b3-44a3-a54c-f96096ac96d0",
+  "type": [
+    "VerifiableCredential",
+    "RevocationList2020Credential"
+  ],
+  "proof": {
+    "type": "Ed25519Signature2020",
+    "created": "2026-12-10T21:03:56Z",
+    "proofValue": "z3dcjQoc6HjVpoEKb4MLKFq3XUFqTsBRveMx9URDamkCd5F6SsgAWp9hQeGXLe26uNLNuEw7wGmAtpyaqUJALXUgX",
+    "proofPurpose": "assertionMethod",
+    "verificationMethod": "did:web:emissor.sunbird.test#key-0"
+  },
+  "issuer": "did:web:emissor.sunbird.test",
+  "@context": [
+    "https://www.w3.org/2018/credentials/v1",
+    "https://w3id.org/vc-revocation-list-2020/v1",
+    "https://w3id.org/security/suites/ed25519-2020/v1"
+  ],
+  "issuanceDate": "2026-12-10T21:03:56.343Z",
+  "credentialSubject": {
+    "id": "did:rcw:4d665081-72b3-44a3-a54c-f96096ac96d0",
+    "type": "RevocationList2020",
+    "encodedList": "H4sIAAAAAAAAA-3OMRGAMBAAsO-Kji7IwRIWwEHv0Nf7qWNd8EuiIMf5jSvvfN4eAEC9NiNWdQIAAAAAAAAAAADgBxsZB1st1DAAAA"
+  }
+}

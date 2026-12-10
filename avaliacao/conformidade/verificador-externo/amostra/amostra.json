@@ -1,0 +1,578 @@
+{
+  "criadoEm": "2026-12-10T21:03:57.215Z",
+  "api": "http://127.0.0.1:4101",
+  "itens": [
+    {
+      "arquivo": "01-escolar.json",
+      "tipo": "escolar",
+      "cpf": "90000000175",
+      "emissaoId": "0e428bef-6a38-4d34-ae5a-0516136868d9",
+      "id": "did:rcw:08d51ee5-314c-4b34-9924-5b546d0d5559",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "revogada"
+      }
+    },
+    {
+      "arquivo": "02-escolar.json",
+      "tipo": "escolar",
+      "cpf": "90000000256",
+      "emissaoId": "77487acc-f9ff-4514-be38-e9494460a350",
+      "id": "did:rcw:e16aa3ae-dc17-4e91-89c2-464129a50bbc",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "revogada"
+      }
+    },
+    {
+      "arquivo": "03-escolar.json",
+      "tipo": "escolar",
+      "cpf": "90000000337",
+      "emissaoId": "627d7035-2e5d-4749-af20-7164c595b96b",
+      "id": "did:rcw:ad7ea3d3-25a5-4e36-bcfd-d1db980459c7",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "revogada"
+      }
+    },
+    {
+      "arquivo": "04-escolar.json",
+      "tipo": "escolar",
+      "cpf": "90000000418",
+      "emissaoId": "e763de22-4ee9-4fad-a2c7-4220b894d4d2",
+      "id": "did:rcw:c513710b-8e11-4e4f-86f4-18380dcefbe6",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "revogada"
+      }
+    },
+    {
+      "arquivo": "05-escolar.json",
+      "tipo": "escolar",
+      "cpf": "90000000507",
+      "emissaoId": "9703d245-f5ac-4b3d-aac8-fbba32530b1c",
+      "id": "did:rcw:e946f766-452c-4aa4-8a4b-fafe59d0d403",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "revogada"
+      }
+    },
+    {
+      "arquivo": "06-escolar.json",
+      "tipo": "escolar",
+      "cpf": "90000000680",
+      "emissaoId": "023220a7-73fe-41a6-a3b6-941a6540c781",
+      "id": "did:rcw:0af311cd-2569-4071-b9c8-dc094f8307e7",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "nao_revogada"
+      }
+    },
+    {
+      "arquivo": "07-escolar.json",
+      "tipo": "escolar",
+      "cpf": "90000000760",
+      "emissaoId": "fc02b005-1ca1-4bda-8125-fa21fec4b82b",
+      "id": "did:rcw:f7c2e3cb-1ea9-441d-9d6c-924198c15259",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "nao_revogada"
+      }
+    },
+    {
+      "arquivo": "08-escolar.json",
+      "tipo": "escolar",
+      "cpf": "90000000841",
+      "emissaoId": "81f2b335-9331-474f-be9c-9a7231058c9f",
+      "id": "did:rcw:646bb3a0-3e0b-4edc-82dc-2fef8e0f5cb5",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "nao_revogada"
+      }
+    },
+    {
+      "arquivo": "09-escolar.json",
+      "tipo": "escolar",
+      "cpf": "90000000922",
+      "emissaoId": "c37e97c8-e579-46c6-8700-e04bef4c8943",
+      "id": "did:rcw:d8774ebf-b943-4836-9a56-203ca7c09fa8",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "nao_revogada"
+      }
+    },
+    {
+      "arquivo": "10-escolar.json",
+      "tipo": "escolar",
+      "cpf": "90000001066",
+      "emissaoId": "6dc48ba9-3734-47db-9604-376b4db6a676",
+      "id": "did:rcw:8d6fa842-056d-4de7-80f4-d83bf58f9e17",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "nao_revogada"
+      }
+    },
+    {
+      "arquivo": "11-escolar.json",
+      "tipo": "escolar",
+      "cpf": "90000001147",
+      "emissaoId": "c7552857-a7d8-49e4-b148-5662a4250533",
+      "id": "did:rcw:c2eb4438-de04-4760-8eaf-9d2c77681ddb",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "nao_revogada"
+      }
+    },
+    {
+      "arquivo": "12-escolar.json",
+      "tipo": "escolar",
+      "cpf": "90000001228",
+      "emissaoId": "caba9717-64ee-4ef0-87ec-bb6226341495",
+      "id": "did:rcw:4835e741-7e2c-40c8-8a5e-8f64740757e4",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "nao_revogada"
+      }
+    },
+    {
+      "arquivo": "13-escolar.json",
+      "tipo": "escolar",
+      "cpf": "90000001309",
+      "emissaoId": "e160354d-8952-4926-b21c-5fc6beea2b28",
+      "id": "did:rcw:be6a91ca-8402-482b-b95d-bc9f8caa9788",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "nao_revogada"
+      }
+    },
+    {
+      "arquivo": "14-escolar.json",
+      "tipo": "escolar",
+      "cpf": "90000001490",
+      "emissaoId": "771a6376-cdf7-4eb4-8094-673d62e2ce99",
+      "id": "did:rcw:e6924a43-fb96-4ab1-b8d9-b3107b5aaa8d",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "nao_revogada"
+      }
+    },
+    {
+      "arquivo": "15-escolar.json",
+      "tipo": "escolar",
+      "cpf": "90000001570",
+      "emissaoId": "eb74b589-1ecd-45ce-a649-9422e4dd7e53",
+      "id": "did:rcw:f9e6d418-9fbe-43a3-be74-9035c8788242",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "nao_revogada"
+      }
+    },
+    {
+      "arquivo": "16-escolar.json",
+      "tipo": "escolar",
+      "cpf": "90000001651",
+      "emissaoId": "f657205c-baa3-441b-95db-134d55a1db4f",
+      "id": "did:rcw:76527fc7-0412-4f47-9788-2697fc03b73f",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "nao_revogada"
+      }
+    },
+    {
+      "arquivo": "17-escolar.json",
+      "tipo": "escolar",
+      "cpf": "90000001732",
+      "emissaoId": "4f4339c7-deea-499a-a2a5-7f61c8d5ad8d",
+      "id": "did:rcw:59f03b14-4039-4a3c-9154-7ce1adb8dbac",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "nao_revogada"
+      }
+    },
+    {
+      "arquivo": "18-escolar.json",
+      "tipo": "escolar",
+      "cpf": "90000001813",
+      "emissaoId": "6ab528ab-676d-4322-836a-314abe6fac11",
+      "id": "did:rcw:482fb0d6-249c-40fc-a946-fa99a95c4a04",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "nao_revogada"
+      }
+    },
+    {
+      "arquivo": "19-escolar.json",
+      "tipo": "escolar",
+      "cpf": "90000001902",
+      "emissaoId": "59793ae0-bf8f-49c6-9cfd-a67b0c59ad40",
+      "id": "did:rcw:d4bc9fce-0df7-4855-9bdb-98faf4b5bd5f",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "nao_revogada"
+      }
+    },
+    {
+      "arquivo": "20-escolar.json",
+      "tipo": "escolar",
+      "cpf": "90000002038",
+      "emissaoId": "6e3b9381-3c81-4e46-b7ee-9f3ecb7da6ad",
+      "id": "did:rcw:fa5f4c81-ba43-47f5-9abc-c016969b80f0",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "nao_revogada"
+      }
+    },
+    {
+      "arquivo": "21-escolar.json",
+      "tipo": "escolar",
+      "cpf": "90000002119",
+      "emissaoId": "54a847ab-2f2d-4e63-9984-45f67eaa29b0",
+      "id": "did:rcw:2d9c18ea-b09c-43d7-872a-0f545d278a0c",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "nao_revogada"
+      }
+    },
+    {
+      "arquivo": "22-escolar.json",
+      "tipo": "escolar",
+      "cpf": "90000002208",
+      "emissaoId": "6bbd6042-acde-4f9e-8f2d-607d54d4e16a",
+      "id": "did:rcw:a511c658-6338-48bd-9b2e-4e2df692ef70",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "nao_revogada"
+      }
+    },
+    {
+      "arquivo": "23-escolar.json",
+      "tipo": "escolar",
+      "cpf": "90000002380",
+      "emissaoId": "2256b3ed-fd24-488e-84b3-7c335f1f5f54",
+      "id": "did:rcw:57976409-4dce-479d-8757-6364c32de6c4",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "nao_revogada"
+      }
+    },
+    {
+      "arquivo": "24-escolar.json",
+      "tipo": "escolar",
+      "cpf": "90000002461",
+      "emissaoId": "cce47f39-3ba5-4b59-8ea2-cc5bc04165ec",
+      "id": "did:rcw:d1125659-5d5d-4179-99ae-87824b20a2ba",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "nao_revogada"
+      }
+    },
+    {
+      "arquivo": "25-escolar.json",
+      "tipo": "escolar",
+      "cpf": "90000002542",
+      "emissaoId": "eb8a7955-8350-4ac9-b61d-f42929685b23",
+      "id": "did:rcw:7b367f8b-5ec5-45b1-8d70-c1ebac3b781c",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "nao_revogada"
+      }
+    },
+    {
+      "arquivo": "26-certificado.json",
+      "tipo": "certificado",
+      "cpf": "91000000192",
+      "emissaoId": "e8df8eeb-8791-455b-b8d9-5f1ed3bd4212",
+      "id": "did:rcw:808522d9-87e0-47be-b9eb-fe48b79a02f0",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "revogada"
+      }
+    },
+    {
+      "arquivo": "27-certificado.json",
+      "tipo": "certificado",
+      "cpf": "91000000273",
+      "emissaoId": "0a531ad9-c144-4f4f-82e5-7494846b42b2",
+      "id": "did:rcw:29356ba9-4006-4831-a391-8ec2a420c1ef",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "revogada"
+      }
+    },
+    {
+      "arquivo": "28-certificado.json",
+      "tipo": "certificado",
+      "cpf": "91000000354",
+      "emissaoId": "76f56217-4214-4985-b2be-b9d4f042e3af",
+      "id": "did:rcw:9dd70799-c776-4a38-88ca-12cbecb420f6",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "revogada"
+      }
+    },
+    {
+      "arquivo": "29-certificado.json",
+      "tipo": "certificado",
+      "cpf": "91000000435",
+      "emissaoId": "afa91d22-aa0e-4852-9230-d89310eb48bf",
+      "id": "did:rcw:5b40c3c6-9cf7-4594-b407-d8a8cf721390",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "revogada"
+      }
+    },
+    {
+      "arquivo": "30-certificado.json",
+      "tipo": "certificado",
+      "cpf": "91000000516",
+      "emissaoId": "bbf3f164-5524-41c4-8f0e-f4c29b1909c4",
+      "id": "did:rcw:0fd1b7bf-6a7d-46ae-a617-aa3986d05a7e",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "revogada"
+      }
+    },
+    {
+      "arquivo": "31-certificado.json",
+      "tipo": "certificado",
+      "cpf": "91000000605",
+      "emissaoId": "e1174a07-5b1b-4150-ae88-6b144cf7329b",
+      "id": "did:rcw:32c9c0c0-65ab-4b3e-8d3a-3262188ae2c4",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "nao_revogada"
+      }
+    },
+    {
+      "arquivo": "32-certificado.json",
+      "tipo": "certificado",
+      "cpf": "91000000788",
+      "emissaoId": "e06be4c5-7017-44e7-a8de-9b1ca9b0d896",
+      "id": "did:rcw:c0f475b0-d4e7-4273-98e1-e0aa60e8774b",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "nao_revogada"
+      }
+    },
+    {
+      "arquivo": "33-certificado.json",
+      "tipo": "certificado",
+      "cpf": "91000000869",
+      "emissaoId": "345f9c70-2b98-47f9-b0fc-0ca0ba22d4c3",
+      "id": "did:rcw:8d8579b8-6caa-4ac8-955d-eb50f87d222d",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "nao_revogada"
+      }
+    },
+    {
+      "arquivo": "34-certificado.json",
+      "tipo": "certificado",
+      "cpf": "91000000940",
+      "emissaoId": "1607c165-618c-430a-8ca1-d26ef5cd0e5e",
+      "id": "did:rcw:681a02ae-f97f-4ac3-a72a-ad4ed25abf5e",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "nao_revogada"
+      }
+    },
+    {
+      "arquivo": "35-certificado.json",
+      "tipo": "certificado",
+      "cpf": "91000001083",
+      "emissaoId": "0ba0876e-f9d1-4acf-96f2-f38a0fd92d10",
+      "id": "did:rcw:7ea94592-393a-4b39-bea2-7b3d366ddfad",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "nao_revogada"
+      }
+    },
+    {
+      "arquivo": "36-certificado.json",
+      "tipo": "certificado",
+      "cpf": "91000001164",
+      "emissaoId": "46c2e922-6926-47a4-9301-b0acda54c226",
+      "id": "did:rcw:7337d824-6001-43fc-ae01-c31c93a1822e",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "nao_revogada"
+      }
+    },
+    {
+      "arquivo": "37-certificado.json",
+      "tipo": "certificado",
+      "cpf": "91000001245",
+      "emissaoId": "27d48fbf-3f9f-4863-8f76-36eb312b0203",
+      "id": "did:rcw:7ac94b6b-1e6c-408c-ab5b-baee8bf30eca",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "nao_revogada"
+      }
+    },
+    {
+      "arquivo": "38-certificado.json",
+      "tipo": "certificado",
+      "cpf": "91000001326",
+      "emissaoId": "50ec7ec7-0cfc-4761-b90f-cbf815cace04",
+      "id": "did:rcw:1ee9b83f-758d-4a71-8a10-8a080c2de588",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "nao_revogada"
+      }
+    },
+    {
+      "arquivo": "39-certificado.json",
+      "tipo": "certificado",
+      "cpf": "91000001407",
+      "emissaoId": "1aeba307-161e-48c1-aaba-d559bd5e87c3",
+      "id": "did:rcw:5ca1982d-2690-4a75-a0e5-30d9ddcf70e0",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "nao_revogada"
+      }
+    },
+    {
+      "arquivo": "40-certificado.json",
+      "tipo": "certificado",
+      "cpf": "91000001598",
+      "emissaoId": "f845b5b4-76fd-4c0e-83dd-434d2bb4e061",
+      "id": "did:rcw:d1e723a5-8484-4e41-9365-89f03584e763",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "nao_revogada"
+      }
+    },
+    {
+      "arquivo": "41-certificado.json",
+      "tipo": "certificado",
+      "cpf": "91000001679",
+      "emissaoId": "3b6ddbb5-0e18-4ad8-a3aa-126ec5136e9b",
+      "id": "did:rcw:e6615e0e-b6d9-4d55-92e9-1d16e1f77dea",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "nao_revogada"
+      }
+    },
+    {
+      "arquivo": "42-certificado.json",
+      "tipo": "certificado",
+      "cpf": "91000001750",
+      "emissaoId": "01b66ff3-5ad0-4078-98f3-5737c65d2c32",
+      "id": "did:rcw:5b292dec-41d1-4e50-a56d-77cd7b32caf3",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "nao_revogada"
+      }
+    },
+    {
+      "arquivo": "43-certificado.json",
+      "tipo": "certificado",
+      "cpf": "91000001830",
+      "emissaoId": "3e6f7af7-024d-47dd-b46a-5cdc92d022d0",
+      "id": "did:rcw:83322a3e-4505-402e-9680-df119ce073c7",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "nao_revogada"
+      }
+    },
+    {
+      "arquivo": "44-certificado.json",
+      "tipo": "certificado",
+      "cpf": "91000001911",
+      "emissaoId": "dfed5a74-b60f-4e3a-9689-772065f78752",
+      "id": "did:rcw:de05b93d-96eb-40d7-82ec-70d03dc46d69",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "nao_revogada"
+      }
+    },
+    {
+      "arquivo": "45-certificado.json",
+      "tipo": "certificado",
+      "cpf": "91000002055",
+      "emissaoId": "60fb29c1-22a4-4ab7-a054-83c11f7f230d",
+      "id": "did:rcw:1f517e41-2ebd-40b2-8f21-4003e11864b9",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "nao_revogada"
+      }
+    },
+    {
+      "arquivo": "46-certificado.json",
+      "tipo": "certificado",
+      "cpf": "91000002136",
+      "emissaoId": "e04482e6-18a1-4a24-b94a-35d678158727",
+      "id": "did:rcw:a54cb361-4638-40e4-92ec-165838eaecfd",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "nao_revogada"
+      }
+    },
+    {
+      "arquivo": "47-certificado.json",
+      "tipo": "certificado",
+      "cpf": "91000002217",
+      "emissaoId": "05e946f5-cb7d-4a2a-99ad-12d71b38e2c1",
+      "id": "did:rcw:0636681b-c9b7-4715-a248-5bc2e79331da",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "nao_revogada"
+      }
+    },
+    {
+      "arquivo": "48-certificado.json",
+      "tipo": "certificado",
+      "cpf": "91000002306",
+      "emissaoId": "7dce5a9d-0a73-4c13-8e81-3321c0dcd587",
+      "id": "did:rcw:e8cd39a1-933b-4635-991e-7dc923619420",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "nao_revogada"
+      }
+    },
+    {
+      "arquivo": "49-certificado.json",
+      "tipo": "certificado",
+      "cpf": "91000002489",
+      "emissaoId": "d2adaf6b-347b-487c-8a7c-112a5f5a9f44",
+      "id": "did:rcw:1b1e81ec-73d9-495d-913a-0679d389dd10",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "nao_revogada"
+      }
+    },
+    {
+      "arquivo": "50-certificado.json",
+      "tipo": "certificado",
+      "cpf": "91000002560",
+      "emissaoId": "5bf090a1-9f43-4264-a319-11dfbaade33d",
+      "id": "did:rcw:86d79d48-e50f-45b0-931a-293d0b0572a4",
+      "esperado": {
+        "assinatura": "valida",
+        "revogacao": "nao_revogada"
+      }
+    },
+    {
+      "arquivo": "51-adulterada-proofvalue.json",
+      "tipo": "escolar",
+      "cpf": "90000000680",
+      "id": "did:rcw:0af311cd-2569-4071-b9c8-dc094f8307e7",
+      "adulterada": "proofValue alterado",
+      "esperado": {
+        "assinatura": "invalida",
+        "revogacao": "qualquer"
+      }
+    },
+    {
+      "arquivo": "52-adulterada-nome.json",
+      "tipo": "escolar",
+      "cpf": "90000000680",
+      "id": "did:rcw:0af311cd-2569-4071-b9c8-dc094f8307e7",
+      "adulterada": "credentialSubject.nomeCompleto alterado",
+      "esperado": {
+        "assinatura": "invalida",
+        "revogacao": "qualquer"
+      }
+    }
+  ]
+}

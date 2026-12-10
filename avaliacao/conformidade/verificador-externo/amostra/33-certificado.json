@@ -1,0 +1,70 @@
+{
+  "id": "did:rcw:8d8579b8-6caa-4ac8-955d-eb50f87d222d",
+  "type": [
+    "VerifiableCredential",
+    "CertificadoConclusao"
+  ],
+  "proof": {
+    "type": "Ed25519Signature2020",
+    "created": "2026-12-10T21:03:43Z",
+    "proofValue": "z3RkR6Js68YNtmr67webMMsWMmLTQeaUTKr1cr7E7qwRaGuYEMbwMNdFnXaLGP6m9GLyPvoU1fqzBgfU4v3zf6MQu",
+    "proofPurpose": "assertionMethod",
+    "verificationMethod": "did:web:emissor.sunbird.test#key-0"
+  },
+  "issuer": "did:web:emissor.sunbird.test",
+  "@context": [
+    "https://www.w3.org/2018/credentials/v1",
+    "https://emissor.sunbird.test/contexts/CertificadoConclusao",
+    "https://w3id.org/security/suites/ed25519-2020/v1"
+  ],
+  "issuanceDate": "2026-12-10T21:03:43.371Z",
+  "credentialStatus": {
+    "id": "did:rcw:4d665081-72b3-44a3-a54c-f96096ac96d0#15623",
+    "type": "RevocationList2020Status",
+    "revocationListIndex": "15623",
+    "revocationListCredential": "did:rcw:4d665081-72b3-44a3-a54c-f96096ac96d0"
+  },
+  "credentialSubject": {
+    "id": "did:jwk:eyJrdHkiOiJFQyIsIngiOiJCTldtR1BaTV9VMHpvckNsdndXaXJmdE1PRVlRSWxITDFyYy02X2w3cWdjIiwieSI6IjZseDQ2end0NVpxdFhaZVV5RzRURl9RelYzYXdrTXlBbE1ZLU1EVzB0TVUiLCJjcnYiOiJQLTI1NiJ9",
+    "cpf": "91000000869",
+    "etapa": "Ensino Fundamental",
+    "serie": "9º ano",
+    "turma": "9º ano B (tarde)",
+    "turno": "Tarde",
+    "escola": "Escola Municipal Rio Coruripe",
+    "estado": "Alagoas",
+    "anoLetivo": 2025,
+    "historico": [
+      {
+        "etapa": "Ensino Fundamental",
+        "serie": "9º ano",
+        "escola": "Escola Municipal Rio Coruripe",
+        "anoLetivo": 2025,
+        "frequencia": 99,
+        "disciplinas": [
+          {
+            "nota": 5.5,
+            "disciplina": "Ciências"
+          },
+          {
+            "nota": 5.8,
+            "disciplina": "História"
+          },
+          {
+            "nota": 9.9,
+            "disciplina": "Língua Portuguesa"
+          },
+          {
+            "nota": 5.2,
+            "disciplina": "Matemática"
+          }
+        ]
+      }
+    ],
+    "municipio": "Arapiraca",
+    "nomeCompleto": "Aluno Carga C000008",
+    "dataConclusao": "2025-12-12",
+    "dataNascimento": "2010-08-08",
+    "numeroMatricula": "2025-000208"
+  }
+}

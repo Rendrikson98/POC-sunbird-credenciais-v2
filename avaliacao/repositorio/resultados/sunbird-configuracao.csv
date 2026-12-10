@@ -1,0 +1,11 @@
+arquivo,origem,situacao,adicionadas,removidas,linhas,motivo
+poc/infra/docker-compose.yml,,novo,242,0,242,"stack da POC: Postgres do domínio, Postgres e Vault do Sunbird, identity, credential-schema, credentials, oid4vc, init e gateway (as imagens são construídas dos serviços sem alteração desta POC)"
+poc/infra/construir-imagens.sh,,novo,21,0,21,confere o commit e a árvore limpa do sunbird-rc-core antes de construir as imagens (S14)
+poc/infra/gerar-certificado.sh,,novo,24,0,24,certificado TLS autoassinado do gateway
+poc/infra/certs/cert.pem,,novo,20,0,20,certificado de teste do gateway (emissor.sunbird.test)
+poc/infra/certs/key.pem,,novo,28,0,28,chave de teste do gateway
+poc/infra/gateway/nginx.conf,,novo,51,0,51,"gateway HTTPS emissor.sunbird.test (did:web, metadados, OID4VCI/OID4VP da carteira, status list e bloqueio das rotas administrativas)"
+poc/infra/sunbird-db/01-bancos.sql,,novo,3,0,3,cria os três bancos dos serviços (identity credential_schema credential) no Postgres do Sunbird
+poc/infra/sunbird-init/init.sh,,novo,16,0,16,cria o did:web do emissor no identity-service se faltar (S13)
+poc/infra/vault/init.sh,,novo,31,0,31,inicializa e destrava o Vault em armazenamento de arquivo e cria o token fixo do identity (S12 e S16)
+poc/infra/vault/vault.hcl,,novo,10,0,10,configuração do Vault com armazenamento em arquivo (o upstream usa modo dev)

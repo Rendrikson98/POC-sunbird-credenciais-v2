@@ -1,0 +1,70 @@
+{
+  "id": "did:rcw:7337d824-6001-43fc-ae01-c31c93a1822e",
+  "type": [
+    "VerifiableCredential",
+    "CertificadoConclusao"
+  ],
+  "proof": {
+    "type": "Ed25519Signature2020",
+    "created": "2026-12-10T21:03:43Z",
+    "proofValue": "z5wRZJ4TUienwZqfJ6FSZYDhG4DmA1DvzHM5iFZkirpPzd3w7ptDLqu1pmic9BnwdKMKxmz2rb2WqMH75Q3Pj6zXL",
+    "proofPurpose": "assertionMethod",
+    "verificationMethod": "did:web:emissor.sunbird.test#key-0"
+  },
+  "issuer": "did:web:emissor.sunbird.test",
+  "@context": [
+    "https://www.w3.org/2018/credentials/v1",
+    "https://emissor.sunbird.test/contexts/CertificadoConclusao",
+    "https://w3id.org/security/suites/ed25519-2020/v1"
+  ],
+  "issuanceDate": "2026-12-10T21:03:43.773Z",
+  "credentialStatus": {
+    "id": "did:rcw:4d665081-72b3-44a3-a54c-f96096ac96d0#15626",
+    "type": "RevocationList2020Status",
+    "revocationListIndex": "15626",
+    "revocationListCredential": "did:rcw:4d665081-72b3-44a3-a54c-f96096ac96d0"
+  },
+  "credentialSubject": {
+    "id": "did:jwk:eyJrdHkiOiJFQyIsIngiOiJBMGFJYW9mUmZKdE9pcGFzUkNfdTh3TGxGRXl1YkVkcG5CcWRBX3o4bVQ0IiwieSI6IlZHdXZlYUZLNmJTYURDblIxN1Z5U0E2ZmQxR2FxeDFhanY2MTE1V3RDeTgiLCJjcnYiOiJQLTI1NiJ9",
+    "cpf": "91000001164",
+    "etapa": "Ensino Fundamental",
+    "serie": "9º ano",
+    "turma": "9º ano A (manhã)",
+    "turno": "Manhã",
+    "escola": "Escola Municipal Sítio Histórico",
+    "estado": "Pernambuco",
+    "anoLetivo": 2025,
+    "historico": [
+      {
+        "etapa": "Ensino Fundamental",
+        "serie": "9º ano",
+        "escola": "Escola Municipal Sítio Histórico",
+        "anoLetivo": 2025,
+        "frequencia": 98.6,
+        "disciplinas": [
+          {
+            "nota": 7.6,
+            "disciplina": "Ciências"
+          },
+          {
+            "nota": 7.9,
+            "disciplina": "História"
+          },
+          {
+            "nota": 7,
+            "disciplina": "Língua Portuguesa"
+          },
+          {
+            "nota": 7.3,
+            "disciplina": "Matemática"
+          }
+        ]
+      }
+    ],
+    "municipio": "Olinda",
+    "nomeCompleto": "Aluno Carga C000011",
+    "dataConclusao": "2025-12-12",
+    "dataNascimento": "2010-11-11",
+    "numeroMatricula": "2025-000211"
+  }
+}

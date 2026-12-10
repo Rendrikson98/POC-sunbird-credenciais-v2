@@ -1,0 +1,70 @@
+{
+  "id": "did:rcw:83322a3e-4505-402e-9680-df119ce073c7",
+  "type": [
+    "VerifiableCredential",
+    "CertificadoConclusao"
+  ],
+  "proof": {
+    "type": "Ed25519Signature2020",
+    "created": "2026-12-10T21:03:45Z",
+    "proofValue": "zuYVPE7sjDX9J2gtPzH4f75MguDpZgr8BQgvPVSKFMYn7DV6i1qvEunC3zR4xTQWvVMfsENZDhB64iVh1Y3eSygQ",
+    "proofPurpose": "assertionMethod",
+    "verificationMethod": "did:web:emissor.sunbird.test#key-0"
+  },
+  "issuer": "did:web:emissor.sunbird.test",
+  "@context": [
+    "https://www.w3.org/2018/credentials/v1",
+    "https://emissor.sunbird.test/contexts/CertificadoConclusao",
+    "https://w3id.org/security/suites/ed25519-2020/v1"
+  ],
+  "issuanceDate": "2026-12-10T21:03:45.439Z",
+  "credentialStatus": {
+    "id": "did:rcw:4d665081-72b3-44a3-a54c-f96096ac96d0#15633",
+    "type": "RevocationList2020Status",
+    "revocationListIndex": "15633",
+    "revocationListCredential": "did:rcw:4d665081-72b3-44a3-a54c-f96096ac96d0"
+  },
+  "credentialSubject": {
+    "id": "did:jwk:eyJrdHkiOiJFQyIsIngiOiJGSDh1Y250T1ZELTVMYkJPbEY3TEVleHIyRGJXRHRSTlJsazRta3pGM3prIiwieSI6Ii0wS3JvLXVFUDZVdGRoUW12MjFoZ1pSREdFa1hqMUg5elNUYkZwWTZjeE0iLCJjcnYiOiJQLTI1NiJ9",
+    "cpf": "91000001830",
+    "etapa": "Ensino Fundamental",
+    "serie": "9º ano",
+    "turma": "9º ano B (tarde)",
+    "turno": "Tarde",
+    "escola": "Escola Municipal Barão Geraldo",
+    "estado": "São Paulo",
+    "anoLetivo": 2025,
+    "historico": [
+      {
+        "etapa": "Ensino Fundamental",
+        "serie": "9º ano",
+        "escola": "Escola Municipal Barão Geraldo",
+        "anoLetivo": 2025,
+        "frequencia": 97.6,
+        "disciplinas": [
+          {
+            "nota": 7.5,
+            "disciplina": "Ciências"
+          },
+          {
+            "nota": 7.8,
+            "disciplina": "História"
+          },
+          {
+            "nota": 6.9,
+            "disciplina": "Língua Portuguesa"
+          },
+          {
+            "nota": 7.2,
+            "disciplina": "Matemática"
+          }
+        ]
+      }
+    ],
+    "municipio": "Campinas",
+    "nomeCompleto": "Aluno Carga C000018",
+    "dataConclusao": "2025-12-12",
+    "dataNascimento": "2010-06-18",
+    "numeroMatricula": "2025-000218"
+  }
+}
