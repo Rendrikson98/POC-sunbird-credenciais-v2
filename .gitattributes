@@ -1,0 +1,2 @@
+# scripts executados no bash (inclusive dentro de containers) precisam de LF
+*.sh text eol=lf
