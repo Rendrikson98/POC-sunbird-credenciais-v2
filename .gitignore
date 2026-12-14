@@ -1,3 +1,7 @@
 node_modules/
 *.pem
 *.log
+
+openspec/
+.agents
+.claude
